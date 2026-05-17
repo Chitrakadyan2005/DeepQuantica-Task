@@ -218,3 +218,37 @@ Frontend communicates with backend using Axios.
 ```js
 http://localhost:5000
 ```
+
+---
+
+# ⚙️ Setup Instructions
+
+## Backend Setup
+
+```bash
+cd backend
+npm install
+node server.js
+```
+
+Run worker separately:
+
+```bash
+node worker.js
+```
+
+Install Python dependencies:
+
+```bash
+pip install pandas scikit-learn
+```
+
+---
+
+## Frontend Setup
+
+```bash
+cd frontend
+npm install
+npm run dev
+```
